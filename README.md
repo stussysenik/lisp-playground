@@ -32,6 +32,7 @@
 - unicode support is also necessary
 
 - use SLIME with Emacs
+- ASDF is essentially a build system...
 
 - `ctrl` + `o` to write out (save the file in nano) + `ENTER` + `ctrl` + `x` to exit nano
 
@@ -146,4 +147,3 @@ rlwrap sbcl
 ```
 
 This approach sets the environment variable at the shell level before SBCL even starts, avoiding the need to modify it from within SBCL's initialization process.
-# lisp-playground
