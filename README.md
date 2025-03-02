@@ -1,3 +1,5 @@
+docs ["Practical Common Lisp" Online Book and Course](https://gigamonkeys.com/book/) https://www.youtube.com/watch?v=-J_xL4IGhJA&list=PLE18841CABEA24090&ab_channel=MITOpenCourseWare
+
 # Concepts
 
 - REPL - read eval print loop
