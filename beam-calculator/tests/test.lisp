@@ -1,0 +1,5 @@
+(format t "~%This is a test file~%")
+(defpackage :test-package (:use :cl))
+(in-package :test-package)
+(defun test-function () (format t "Test function works!~%"))
+(format t "~%test.lisp loaded successfully~%") 
