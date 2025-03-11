@@ -1,3 +1,27 @@
+# How to run the Navier-Stokes solver
+```
+;; 1. Start SBCL
+rlwrap sbcl
+
+;; 2. Load the file
+(load "utils/run-navier-stokes")
+
+;; 3. Switch to the package
+(in-package :navier-stokes)
+
+;; 4. Run the example (this creates and returns a fluid domain)
+(lid-driven-cavity-example)
+
+;; 5. Now you can create your own domain if you want
+(define-fluid-domain my-domain :nx 60 :ny 60)
+
+;; 6. Run simulation on your custom domain
+(run-simulation my-domain 100)
+
+;; 7. Visualize results
+(visualize-flow my-domain)
+```
+
 # Beam Calculator
 
 A beam deflection calculator implemented in Common Lisp, demonstrating structural engineering calculations and the power of Lisp macros.
