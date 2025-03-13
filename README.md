@@ -1,5 +1,9 @@
 # IDE
-- the package you're thinking of is called portacle
+- the package you're thinking of is called Portacle
+
+# Fun tools to play with:
+- OpenMusic
+- cl-collider
 
 # How to run the Navier-Stokes solver
 ```
