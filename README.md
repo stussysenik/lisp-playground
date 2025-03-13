@@ -1,3 +1,6 @@
+# IDE
+- the package you're thinking of is called portacle
+
 # How to run the Navier-Stokes solver
 ```
 ;; 1. Start SBCL
